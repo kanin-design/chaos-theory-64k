@@ -167,10 +167,6 @@ struct Menu {
         label(@"Space  Pause      \u2190 \u2192  5 seconds      F  Full screen      M  Sound      C  FPS "
               @"counter      Esc  Back",
               margin, 574, 12, .3, false, .62);
-        auto t = label(@"Contains bright flashes", 0, 574, 12, .3, false, .62);
-        r = t.frame;
-        r.origin.x = menuWidth - margin - r.size.width;
-        t.frame = r;
         root.geometryFlipped = YES;
         [view addSublayer:root];
         plate = box({}, tone(0, .7), view);

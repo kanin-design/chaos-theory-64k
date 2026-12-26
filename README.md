@@ -1,8 +1,6 @@
 # Chaos Theory for Mac
 
-An unofficial native port of [Conspiracy](https://github.com/ConspiracyHu)'s 2006 64K intro to Apple silicon. One file of 50,560 bytes holds the whole show: 4 minutes 9 seconds of Metal graphics, the original soundtrack played by its own synthesizer, and a launcher.
-
-**The show contains bright flashes.**
+An unofficial native port of [Conspiracy](https://github.com/ConspiracyHu)'s 2006 64K intro to Apple silicon. One file of 50,528 bytes holds the whole show: 4 minutes 9 seconds of Metal graphics, the original soundtrack played by its own synthesizer, and a launcher.
 
 ![Nine scenes from the show](docs/show.jpg)
 
