@@ -4,23 +4,26 @@ An unofficial native port of [Conspiracy](https://github.com/ConspiracyHu)'s 200
 
 ![Nine scenes from the show](docs/show.jpg)
 
-## Run
+## Download
 
-You need a Mac with Apple silicon. The file is built for macOS 13 or later, but has only been tested on macOS 27.
+You need a Mac with Apple silicon. It is built for macOS 13 or later, but has only been tested on macOS 27.
+
+| Download | What it is |
+| --- | --- |
+| [chaos-theory-1.0.zip](https://github.com/kanin-design/chaos-theory-64k/releases/download/v1.0/chaos-theory-1.0.zip) | The 64K program with a readme and the licenses |
+| [Chaos-Theory-1.0-app.zip](https://github.com/kanin-design/chaos-theory-64k/releases/download/v1.0/Chaos-Theory-1.0-app.zip) | The same show as a Mac app, not packed to 64K |
+
+macOS blocks both the first time, because they are not notarized. Click Done, then open System Settings, Privacy & Security, and click Open Anyway.
+
+Or fetch and run the program in Terminal, which macOS does not block:
 
 ```sh
-git clone https://github.com/kanin-design/chaos-theory-64k.git
-./chaos-theory-64k/chaos-theory
-```
-
-The file has an ad hoc signature and isn't notarized. If you download it with a browser, macOS blocks it. Clear that with:
-
-```sh
-xattr -d com.apple.quarantine chaos-theory
+curl -LO https://github.com/kanin-design/chaos-theory-64k/releases/latest/download/chaos-theory
 chmod +x chaos-theory
+./chaos-theory
 ```
 
-At start it unpacks the player into a private folder in `/tmp`, runs it from there and removes it when you quit. It doesn't use the network.
+The program unpacks its player into a private folder in `/tmp`, runs it from there and removes it when you quit. The app runs the player directly. Neither uses the network.
 
 ## Launcher
 
@@ -39,6 +42,8 @@ Click a scene to start from it.
 | R | | Restart |
 | Esc | Quit | Back to the launcher |
 | Q | Quit | Quit |
+
+The program also takes options:
 
 | Option | Effect |
 | --- | --- |
@@ -71,6 +76,8 @@ This writes `chaos-theory`. The build converts the original project and music fi
 | `original/` | Conspiracy's project (`ct.min`) and music (`music.mvm`), unchanged |
 | `tools/` | Data converters and the packer |
 | `tests/` | Checks against recorded results |
+
+`python3 tools/release.py 1.0` then packs the downloads into `build/release-1.0`.
 
 ## Test
 
