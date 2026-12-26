@@ -95,6 +95,9 @@ The expected frames and sound were recorded on one Mac. Another GPU or macOS ver
 - A launcher, and the show returns to it at the end.
 - 1080p by default, up to 4K.
 - Motion is computed for the exact time of each frame, not in steps of 10 ms.
+- The code is lightly optimized for size and speed.
+
+It could be packed smaller. I left it at 50,528 bytes to avoid more unpacking at start, which now takes about 0.2 seconds.
 
 ## Credits and license
 
